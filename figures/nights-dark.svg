@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 130" width="880" height="130" role="img" aria-label="Sleeps it got to within 5 minutes: 8 of the 9 I built it on, and 5 of 6 new ones." font-family="-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif">
+<text x="0" y="22" font-size="21" font-weight="700" fill="#f0f6fc" text-anchor="start">Sleeps it got to within 5 minutes</text>
+<text x="196" y="72" font-size="18" font-weight="600" fill="#f0f6fc" text-anchor="end">The 9 I built it on</text>
+<circle cx="224" cy="66" r="12" fill="#338ced" />
+<circle cx="258" cy="66" r="12" fill="#338ced" />
+<circle cx="292" cy="66" r="12" fill="#338ced" />
+<circle cx="326" cy="66" r="12" fill="#338ced" />
+<circle cx="360" cy="66" r="12" fill="#338ced" />
+<circle cx="394" cy="66" r="12" fill="#338ced" />
+<circle cx="428" cy="66" r="12" fill="#338ced" />
+<circle cx="462" cy="66" r="12" fill="#338ced" />
+<circle cx="496" cy="66" r="12" fill="#2f353d" />
+<text x="566" y="73" font-size="21" font-weight="700" fill="#f0f6fc" text-anchor="start">8 of 9</text>
+<text x="196" y="118" font-size="18" font-weight="600" fill="#f0f6fc" text-anchor="end">6 new ones</text>
+<circle cx="224" cy="112" r="12" fill="#338ced" />
+<circle cx="258" cy="112" r="12" fill="#338ced" />
+<circle cx="292" cy="112" r="12" fill="#338ced" />
+<circle cx="326" cy="112" r="12" fill="#338ced" />
+<circle cx="360" cy="112" r="12" fill="#338ced" />
+<circle cx="394" cy="112" r="12" fill="#2f353d" />
+<text x="566" y="119" font-size="21" font-weight="700" fill="#f0f6fc" text-anchor="start">5 of 6</text>
+</svg>
