@@ -4,7 +4,11 @@
 
 The whole project in 90 seconds, with sound:
 
-VIDEO_LINK
+
+
+https://github.com/user-attachments/assets/328864b3-70d9-4fb0-8a98-1a5e8ace05f1
+
+
 
 I have a Withings sensor under my mattress. It knows when I get into bed, and it guesses when I fall asleep. I wanted the moment in between: when I put the movie away, closed my eyes and tried to sleep.
 
